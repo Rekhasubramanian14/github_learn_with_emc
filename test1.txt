@@ -1,1 +1,2 @@
 Creating the first file in git_leran _with_emc
+Adding some other changes
